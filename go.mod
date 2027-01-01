@@ -5,7 +5,7 @@ go 1.27.5
 require (
 	github.com/BurntSushi/toml v1.6.0
 	github.com/Masterminds/semver v1.5.0
-	github.com/onsi/gomega v1.47.2
+	github.com/onsi/gomega v1.47.5
 	github.com/paketo-buildpacks/occam v0.31.4
 	github.com/paketo-buildpacks/packit/v2 v2.26.0
 	github.com/sclevine/spec v1.4.0
@@ -62,24 +62,24 @@ require (
 	github.com/apparentlymart/go-textseg/v17 v17.0.1 // indirect
 	github.com/aquasecurity/go-pep440-version v0.0.1 // indirect
 	github.com/aquasecurity/go-version v0.0.1 // indirect
-	github.com/aws/aws-sdk-go-v2 v1.51.1 // indirect
-	github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.8.1 // indirect
-	github.com/aws/aws-sdk-go-v2/config v1.34.2 // indirect
-	github.com/aws/aws-sdk-go-v2/credentials v1.22.2 // indirect
-	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.16 // indirect
-	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.19 // indirect
-	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.19 // indirect
-	github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.19 // indirect
-	github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.31 // indirect
-	github.com/aws/aws-sdk-go-v2/service/internal/checksum v1.11.20 // indirect
-	github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.19 // indirect
-	github.com/aws/aws-sdk-go-v2/service/internal/s3shared v1.21.1 // indirect
-	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.2 // indirect
-	github.com/aws/aws-sdk-go-v2/service/signin v1.16.2 // indirect
-	github.com/aws/aws-sdk-go-v2/service/sso v1.41.2 // indirect
-	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.2 // indirect
-	github.com/aws/aws-sdk-go-v2/service/sts v1.57.2 // indirect
-	github.com/aws/smithy-go v1.32.0 // indirect
+	github.com/aws/aws-sdk-go-v2 v1.51.2 // indirect
+	github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.8.2 // indirect
+	github.com/aws/aws-sdk-go-v2/config v1.34.3 // indirect
+	github.com/aws/aws-sdk-go-v2/credentials v1.22.3 // indirect
+	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.17 // indirect
+	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.20 // indirect
+	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.20 // indirect
+	github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.20 // indirect
+	github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.32 // indirect
+	github.com/aws/aws-sdk-go-v2/service/internal/checksum v1.11.21 // indirect
+	github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.20 // indirect
+	github.com/aws/aws-sdk-go-v2/service/internal/s3shared v1.21.2 // indirect
+	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.3 // indirect
+	github.com/aws/aws-sdk-go-v2/service/signin v1.16.3 // indirect
+	github.com/aws/aws-sdk-go-v2/service/sso v1.41.3 // indirect
+	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.3 // indirect
+	github.com/aws/aws-sdk-go-v2/service/sts v1.57.3 // indirect
+	github.com/aws/smithy-go v1.32.1 // indirect
 	github.com/aymanbagabas/go-osc52/v2 v2.0.1 // indirect
 	github.com/bgentry/go-netrc v0.0.0-20140422174119-9fd32a8b3d3d // indirect
 	github.com/bitnami/go-version v0.0.0-20250131085805-b1f57a8634ef // indirect
@@ -92,16 +92,17 @@ require (
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/charmbracelet/colorprofile v0.4.3 // indirect
 	github.com/charmbracelet/lipgloss v1.1.1 // indirect
-	github.com/charmbracelet/x/ansi v0.12.1 // indirect
+	github.com/charmbracelet/x/ansi v0.12.2 // indirect
 	github.com/charmbracelet/x/cellbuf v0.0.15 // indirect
 	github.com/charmbracelet/x/term v0.2.2 // indirect
 	github.com/clipperhouse/displaywidth v0.11.0 // indirect
 	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
 	github.com/cloudflare/circl v1.6.5 // indirect
 	github.com/cncf/xds/go v0.0.0-20260202195803-dba9d589def2 // indirect
+	github.com/containerd/callscreen v0.1.0 // indirect
 	github.com/containerd/cgroups/v3 v3.1.3 // indirect
 	github.com/containerd/containerd/api v1.12.0 // indirect
-	github.com/containerd/containerd/v2 v2.4.3 // indirect
+	github.com/containerd/containerd/v2 v2.4.4 // indirect
 	github.com/containerd/continuity v0.5.0 // indirect
 	github.com/containerd/errdefs v1.0.0 // indirect
 	github.com/containerd/errdefs/pkg v0.3.0 // indirect
@@ -162,7 +163,7 @@ require (
 	github.com/googleapis/enterprise-certificate-proxy v0.3.26 // indirect
 	github.com/googleapis/gax-go/v2 v2.27.1 // indirect
 	github.com/gookit/color v1.6.3 // indirect
-	github.com/gpustack/gguf-parser-go v0.31.1 // indirect
+	github.com/gpustack/gguf-parser-go v0.32.0 // indirect
 	github.com/hashicorp/aws-sdk-go-base/v2 v2.0.0-beta.76 // indirect
 	github.com/hashicorp/errwrap v1.1.0 // indirect
 	github.com/hashicorp/go-cleanhttp v0.5.2 // indirect
@@ -183,12 +184,12 @@ require (
 	github.com/klauspost/compress v1.21.0 // indirect
 	github.com/klauspost/cpuid/v2 v2.4.2 // indirect
 	github.com/klauspost/pgzip v1.3.1 // indirect
-	github.com/lucasb-eyer/go-colorful v1.4.1 // indirect
+	github.com/lucasb-eyer/go-colorful v1.5.0 // indirect
 	github.com/lufia/plan9stats v0.0.0-20260330125221-c963978e514e // indirect
 	github.com/magiconair/properties v1.19.0 // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
-	github.com/mattn/go-runewidth v0.0.33 // indirect
+	github.com/mattn/go-runewidth v0.0.34 // indirect
 	github.com/mattn/go-sqlite3 v1.14.55 // indirect
 	github.com/mgutz/ansi v0.0.0-20200706080929-d51e80ef957d // indirect
 	github.com/mholt/archives v0.1.5 // indirect
@@ -287,12 +288,12 @@ require (
 	github.com/vbatts/go-mtree v0.8.0 // indirect
 	github.com/vbatts/tar-split v0.12.5 // indirect
 	github.com/vbauerster/cupwriter v0.0.6 // indirect
-	github.com/vbauerster/mpb/v8 v8.17.0 // indirect
+	github.com/vbauerster/mpb/v8 v8.17.1 // indirect
 	github.com/vifraa/gopom v1.0.0 // indirect
 	github.com/wagoodman/go-partybus v0.0.0-20230516145632-8ccac152c651 // indirect
 	github.com/wagoodman/go-progress v0.0.0-20260303201901-10176f79b2c0 // indirect
 	github.com/xanzy/ssh-agent v0.3.3 // indirect
-	github.com/xo/terminfo v1.3.1 // indirect
+	github.com/xo/terminfo v1.3.2 // indirect
 	github.com/youmark/pkcs8 v0.0.0-20240726163527-a2c0da244d78 // indirect
 	github.com/yusufpapurcu/wmi v1.2.4 // indirect
 	github.com/zclconf/go-cty v1.20.1 // indirect
@@ -332,7 +333,7 @@ require (
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/warnings.v0 v0.1.2 // indirect
 	howett.net/plist v1.0.1 // indirect
-	modernc.org/libc v1.83.4 // indirect
+	modernc.org/libc v1.83.5 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.13.2 // indirect
 	modernc.org/sqlite v1.64.0 // indirect
